@@ -73,7 +73,7 @@ export const EXPERIENCE: Experience[] = [
   {
     id: 3,
     role: "BE, Civil Engineering",
-    company: "K. K. Wagh Institute, Nashik",
+    company: "K.K Wagh Institute Of Engineering Education and Research, Nashik",
     period: "2017 – 2021",
     description: "Graduated with 9.25/10 CPI. Strong foundation in surveying, structural analysis, and infrastructure planning."
   }
